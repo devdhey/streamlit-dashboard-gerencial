@@ -5,3 +5,6 @@ mvenv
 .images/*
 .images/
 images/
+
+.gitignore
+.gitignore
